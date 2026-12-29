@@ -44,6 +44,6 @@ function serviceWorker(): Plugin {
 
 export default defineConfig({
   // Relative paths, so the build also works from a subfolder.
-  base: './',
+  base: '/loop-breaker/',
   plugins: [react(), serviceWorker()],
 });
